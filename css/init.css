@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+
+:root {
+  --color-white: #FFFFFF;
+  --color-black: #000000;
+  --color-blue-950: #0D192C;
+  --color-blue-900: #15263F;
+  --color-blue-800: #2E405A;
+  --color-blue-500: #8BACD9;
+  --color-cyan: #00FFF8;
+
+  --text-preset-1-font-size: 22px;
+  --text-preset-1-line-height: 125%;
+  --text-preset-1-font-weight: 600;
+  --text-preset-1-font-family: 'Outfit', sans-serif;
+  --text-preset-2-font-size: 18px;
+  --text-preset-2-line-height: 145%;
+  --text-preset-2-font-weight: 300;
+  --text-preset-2-font-family: 'Outfit', sans-serif;
+  --text-preset-3-font-size: 16px;
+  --text-preset-3-line-height: 125%;
+  --text-preset-3-font-weight: 600;
+  --text-preset-3-font-family: 'Outfit', sans-serif;
+  --text-preset-3-regular-font-size: 16px;
+  --text-preset-3-regular-line-height: 125%;
+  --text-preset-3-regular-font-weight: 400;
+  --text-preset-3-regular-font-family: 'Outfit', sans-serif;
+
+  --spacing-0: 0px;
+  --spacing-100: 8px;
+  --spacing-200: 16px;
+  --spacing-300: 24px;
+}
